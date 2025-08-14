@@ -1,0 +1,13 @@
+// write a Program addition tow numbers.
+
+public class addition
+{
+    public static void main(String[] args) 
+    {
+        int a , b, c ;
+        a = 10 ;
+        b = 30 ;
+        c = a + b ;
+        System.out.println("Sum is = " +c);    
+    }
+}
